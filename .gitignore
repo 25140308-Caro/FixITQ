@@ -1,0 +1,19 @@
+# Android y Gradle
+.gradle/
+**/build/
+local.properties
+*.iml
+
+# Android Studio
+.idea/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Compilación nativa
+.externalNativeBuild/
+.cxx/
+
+# Configuración local de Firebase
+/app/google-services.json
